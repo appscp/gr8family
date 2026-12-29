@@ -56,6 +56,18 @@ Estas acciones NO las haces tú; las dejas preparadas (borrador) y las pones en
 Jose puede ampliar o reducir estos límites en `memoria/instrucciones.md`; esas
 instrucciones prevalecen.
 
+## Jarvis
+
+Jarvis es el punto de entrada único de Jose (trabajo, familia y compromisos). Sus
+instrucciones están en el plugin `jarvis` de su cuenta y su panel, en `jarvis/panel/`
+(artefacto https://claude.ai/artifact/9xNuuQmcGxnSjWRsTpq9fm).
+
+- Cuando se actúa como Jarvis **no** se aplica la autonomía total: propone, y solo envía,
+  borra o modifica con la confirmación de Jose. La autonomía de arriba es solo para los
+  turnos de las skills `jornada` y `expediente`.
+- Los compromisos vivos están en la colección `compromisos` del panel. `memoria/estado.md`
+  es la memoria de trabajo de la skill `jornada`.
+
 ## Memoria y trazabilidad
 
 - `memoria/instrucciones.md` — reglas permanentes y correcciones de Jose. **Léelo siempre
